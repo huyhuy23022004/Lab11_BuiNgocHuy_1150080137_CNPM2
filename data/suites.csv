@@ -1,4 +1,4 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","1550","TC04 - Username rỗng","Selenium CI Suite","2026-12-10","passed","2026-12-10","com.automation.tests.LoginTest","Smoke Tests","com.automation.tests.LoginTest","testLoginEmptyUsername"
-"Kiểm thử đăng nhập vào hệ thống với thông tin chính danh.","2000","TC01 - Đăng nhập thành công với tài khoản hợp lệ","Selenium CI Suite","2026-12-10","passed","2026-12-10","com.automation.tests.LoginTest","Smoke Tests","com.automation.tests.LoginTest","testLoginSuccess"
-"","952","TC02 - Sai mật khẩu hiển thị thông báo lỗi","Selenium CI Suite","2026-12-10","passed","2026-12-10","com.automation.tests.LoginTest","Smoke Tests","com.automation.tests.LoginTest","testLoginWrongPassword"
+"Kiểm thử đăng nhập vào hệ thống với thông tin chính danh.","2291","TC01 - Đăng nhập thành công với tài khoản hợp lệ","Selenium CI Suite","2026-12-11","passed","2026-12-11","com.automation.tests.LoginTest","Smoke Tests","com.automation.tests.LoginTest","testLoginSuccess"
+"","2344","TC04 - Username rỗng","Selenium CI Suite","2026-12-11","passed","2026-12-11","com.automation.tests.LoginTest","Smoke Tests","com.automation.tests.LoginTest","testLoginEmptyUsername"
+"","1046","TC02 - Sai mật khẩu hiển thị thông báo lỗi","Selenium CI Suite","2026-12-11","passed","2026-12-11","com.automation.tests.LoginTest","Smoke Tests","com.automation.tests.LoginTest","testLoginWrongPassword"
